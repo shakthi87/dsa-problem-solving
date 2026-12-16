@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-class Main {
+class Pattern6 {
     public static void main(String[] args) {
       Scanner scan=new Scanner(System.in);
       int n=scan.nextInt();
