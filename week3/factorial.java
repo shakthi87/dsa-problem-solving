@@ -1,0 +1,10 @@
+class Solution {
+    int factorial(int n) {
+        // code here
+        int fac=1;
+        for(int i=1;i<=n;i++){
+            fac=i*fac;
+        }
+        return fac;
+    }
+}
